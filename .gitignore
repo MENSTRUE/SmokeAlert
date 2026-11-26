@@ -40,11 +40,6 @@ data/processed/
 *.hdf5
 
 # Model checkpoints
-*.pt
-*.pth
-*.ckpt
-*.onnx
-*.safetensors
 *.tflite
 
 # Archives

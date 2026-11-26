@@ -1,0 +1,18 @@
+{
+  "task": "smoke/fire bounding-box detection",
+  "class_ids": {
+    "0": "smoke",
+    "1": "fire"
+  },
+  "checkpoint": "smokealert_yolo11n_best.pt",
+  "imgsz": 640,
+  "model": "YOLO11n",
+  "dataset": "D-Fire",
+  "source_url": "https://github.com/gaia-solutions-on-demand/DFireDataset",
+  "source_input": "/kaggle/input/datasets/loliwibu/smokealert-dataset/DFire_Kaggle",
+  "license": "Check the upstream D-Fire dataset and pretrained weight licenses before redistribution",
+  "pretrained": "Ultralytics YOLO11n",
+  "test_evaluated_after_validation_selection": true,
+  "warning": "Prototype; not an emergency or safety-certified detection system",
+  "utc_exported": "2026-11-24T06:03:50.899850+00:00"
+}

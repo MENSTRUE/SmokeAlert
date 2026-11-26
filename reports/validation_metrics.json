@@ -1,0 +1,12 @@
+{
+  "model": "YOLO11n",
+  "selection": "best.pt selected using training-time validation fitness",
+  "validation_map50": 0.7342610478480844,
+  "validation_map50_95": 0.4201701205915375,
+  "validation_precision_mean": 0.7480701120636231,
+  "validation_recall_mean": 0.6639886320882429,
+  "validation_per_class_map50_95": {
+    "smoke": 0.4932188687242589,
+    "fire": 0.34712137245881625
+  }
+}

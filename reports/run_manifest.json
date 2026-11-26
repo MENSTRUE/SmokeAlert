@@ -1,0 +1,48 @@
+{
+  "seed": 42,
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "ultralytics": "8.4.218",
+  "input_dataset": "/kaggle/input/datasets/loliwibu/smokealert-dataset/DFire_Kaggle",
+  "data_root": "/kaggle/input/datasets/loliwibu/smokealert-dataset/DFire_Kaggle/data",
+  "original_split_counts": {
+    "train": 14122,
+    "val": 3099,
+    "test": 4306
+  },
+  "clean_split_counts": {
+    "train": {
+      "original_images": 14122,
+      "clean_images": 13898,
+      "quarantined_images": 224,
+      "negative_images": 6458,
+      "smoke_boxes": 7538,
+      "fire_boxes": 9073
+    },
+    "val": {
+      "original_images": 3099,
+      "clean_images": 3045,
+      "quarantined_images": 54,
+      "negative_images": 1375,
+      "smoke_boxes": 1692,
+      "fire_boxes": 2017
+    },
+    "test": {
+      "original_images": 4306,
+      "clean_images": 4244,
+      "quarantined_images": 62,
+      "negative_images": 2005,
+      "smoke_boxes": 2253,
+      "fire_boxes": 2740
+    }
+  },
+  "no_exact_hash_across_split": true,
+  "champion": "YOLO11n",
+  "epochs_requested": 35,
+  "imgsz": 640,
+  "limitations": [
+    "Subset after invalid label quarantine",
+    "Unknown acquisition group overlap",
+    "No independent smoke/steam/haze or deployment evaluation"
+  ]
+}

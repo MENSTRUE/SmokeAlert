@@ -1,0 +1,11 @@
+{
+  "task": "image-level smoke/fire presence (not bbox detection)",
+  "strategy": "per-class train-majority constant predictor",
+  "train_prevalence": [
+    0.48201180025903007,
+    0.26205209382644984
+  ],
+  "validation_macro_f1": 0.0,
+  "validation_accuracy_exact_match": 0.451559934318555,
+  "IMPORTANT": "Image-level baseline must never be compared directly to detection mAP."
+}

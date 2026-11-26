@@ -1,0 +1,43 @@
+{
+  "source": "/kaggle/input/datasets/loliwibu/smokealert-dataset/DFire_Kaggle/data",
+  "classes": {
+    "0": "smoke",
+    "1": "fire"
+  },
+  "raw_image_count": 21527,
+  "clean_image_count": 21187,
+  "quarantined_image_count": 340,
+  "cross_split_duplicate_hash_groups": 0,
+  "counts": {
+    "train": {
+      "original_images": 14122,
+      "clean_images": 13898,
+      "quarantined_images": 224,
+      "negative_images": 6458,
+      "smoke_boxes": 7538,
+      "fire_boxes": 9073
+    },
+    "val": {
+      "original_images": 3099,
+      "clean_images": 3045,
+      "quarantined_images": 54,
+      "negative_images": 1375,
+      "smoke_boxes": 1692,
+      "fire_boxes": 2017
+    },
+    "test": {
+      "original_images": 4306,
+      "clean_images": 4244,
+      "quarantined_images": 62,
+      "negative_images": 2005,
+      "smoke_boxes": 2253,
+      "fire_boxes": 2740
+    }
+  },
+  "quarantine_reasons": {
+    "invalid_label": 340
+  },
+  "quarantine_policy": "exclude whole image for invalid/missing label or corruption; exclude all cross-split identical hashes",
+  "source_video_site_independence": "UNVERIFIED",
+  "near_duplicate_independence": "UNVERIFIED"
+}

@@ -1,0 +1,35 @@
+{
+  "task": "object detection",
+  "dataset": "D-Fire",
+  "model": "YOLO11n",
+  "test_images_clean": 4244,
+  "test_map50": 0.7366123260726315,
+  "test_map50_95": 0.4150277874004377,
+  "test_precision_mean": 0.7348527432628995,
+  "test_recall_mean": 0.6681992169963445,
+  "per_class": [
+    {
+      "class_id": 0,
+      "name": "smoke",
+      "precision": 0.7915662235076838,
+      "recall": 0.729693741677763,
+      "ap50": 0.7944561431912736,
+      "ap50_95": 0.4850833403059999
+    },
+    {
+      "class_id": 1,
+      "name": "fire",
+      "precision": 0.6781392630181153,
+      "recall": 0.6067046923149261,
+      "ap50": 0.6787685089539894,
+      "ap50_95": 0.3449722344948755
+    }
+  ],
+  "caveats": [
+    "Test split is cleaned subset, not necessarily entire official original test",
+    "True video/site-disjointness not established",
+    "Near duplicates not exhaustively excluded",
+    "No calibrated false alarms per hour in field settings",
+    "Do not use as standalone fire alarm"
+  ]
+}
