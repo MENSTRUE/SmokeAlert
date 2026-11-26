@@ -1,17 +1,15 @@
-# scripts
+# Scripts — Windows PowerShell and dataset examples
 
-Development, validation, and maintenance scripts.
+## Existing entry points
 
-## Current status
+| Script | Usage | Side effects |
+|---|---|---|
+| `START_BACKEND.ps1` | Start FastAPI 8000 | Creates .venv if needed, installs requirements |
+| `START_FRONTEND.ps1` | Start Vite 5173 | `npm install`, opens dev process |
+| `TEST_ALL.ps1` | Backend pytest + frontend production build | Generates build outputs |
+| `SMOKE_REAL.ps1 -ImagePath <path>` | Sends true file to `/predict` | Needs running backend |
+| `PREPARE_TEST_IMAGES.py` | Select 12 labeled D-Fire test examples | Previously backed up prior manual_test and wrote examples |
 
-Inspect the actual files in this directory before documenting
-implementation details. Do not infer working functionality
-from directory existence alone.
+## Boundaries
 
-## Documentation requirements
-
-Record relevant inputs, outputs, dependencies, test evidence,
-known limitations, and reproducibility instructions.
-
-Update this document whenever the corresponding implementation
-or experiment artifacts change.
+Scripts operate locally; no production deployment is implemented. `TEST_ALL` includes mocked inference and requires separate real-image validation. Do not invoke PREPARE_TEST_IMAGES automatically on every run or overwrite established samples. Do not commit secrets. See [troubleshooting](../docs/id/troubleshooting.md).

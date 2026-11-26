@@ -1,11 +1,3 @@
-# Backend Agent Rules
+# Backend agent contract
 
-Follow the root AGENTS.md.
-
-Use modular inference services, input validation, explicit
-API schemas, error handling, and automated tests.
-
-Never return fabricated model predictions or silently
-replace missing checkpoints with untrained models.
-
-Document verified endpoints and deployment requirements.
+Follow root `AGENTS.md`. Preserve `app.main:app`, `/api/v1` response contract, class mapping `{0: smoke,1: fire}`, original `.pt` checkpoint and Pixel xyxy output. Verify content type, image signature, dimensions, size, error response; do not expose untrusted exception details. Model load success is not correctness. Run `pytest` and a separate real-image smoke test. Avoid public deployment without auth/rate limiting/TLS and internal path redaction. No code modifications for documentation-only tasks.

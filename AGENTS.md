@@ -1,61 +1,37 @@
-# AGENTS.md — SmokeAlert
+# AGENTS.md — SmokeAlert operational engineering contract
 
-## Mission
+## Objective and source of truth
 
-Maintain SmokeAlert under the 100 Days of Projects
-engineering and scientific integrity requirements.
+Maintain an evidence-based D-Fire smoke/fire image detection research prototype. Priority: actual source code/tests → recorded experiment artifacts in `reports/` → original dataset manifests → model checkpoint metadata → documentation. Never make code match a narrative by fabricating evidence.
 
-## Source of truth
+## Structure invariants
 
-1. Actual repository code and tests.
-2. Original experiment artifacts and notebook outputs.
-3. Dataset and model provenance.
-4. Documentation, which must reflect implementation.
+Fixed roots: `notebooks`, `models`, `reports`, `assets`, `backend`, `frontend`, `docs/id`, `docs/en`, `scripts`; preserve existing files, no `datasets/` root. Do not fill empty directories with nonfunctional source. Notebook absent: do not invent original research history.
 
-## Repository invariants
+## Before → Now → Next
 
-- Preserve the existing repository structure.
-- Do not create a root `datasets/` directory.
-- Do not overwrite existing files without reviewing them.
-- Do not introduce empty source-code files.
-- Preserve research artifacts and original evidence.
-- Prefer minimal and auditable changes.
+Before: clean D-Fire subset + YOLO11n training and held-out test. Now: `.pt` inference backend, React frontend, local owner logs and artifacts. Next: confirm licenses, reproduce Kaggle notebook, independent leakage audit, real-image E2E, clean-room recovery, ONNX parity.
 
-## Required workflow
+## Code change protocol
 
-Phase 0: Repository and source audit.
-Phase 1: Dataset and model verification.
-Phase 2: Backend inference implementation.
-Phase 3: Frontend application.
-Phase 4: Integration, tests, and documentation.
+Before editing inspect Git status and diff; changes must be minimal and scoped. Never overwrite checkpoint/report/test metrics. Model map exactly `{0:'smoke',1:'fire'}`; preserve `imgsz=640` unless change explicitly measured. Restrict uploads and validate content, record errors without leaking internals. Frontend must call real API, not mock response.
 
-## Scientific integrity
+## Dataset and scientific integrity
 
-- Never invent accuracy, F1, precision, recall, or loss.
-- Select champions using validation metrics only.
-- Keep the final test set separate.
-- Investigate exact duplicates and potential leakage.
-- Distinguish model execution from prediction correctness.
-- Do not claim production readiness without evidence.
+Retain train/val/test isolation; validation selects champion; held-out not used to tune. Exact-hash audit is not near-duplicate/site disjoint verification. Never compare image-level baseline against detection mAP; don't call model 'fire alarm'. Preserve dataset license and source before redistribution. Model `.pt` is the runtime; `.onnx` parity unverified.
 
-## Security
+## Security and tests
 
-- Do not commit secrets or credentials.
-- Validate API inputs and uploaded files.
-- Use trusted model checkpoints.
-- Avoid exposing development services publicly.
+Before merging: run Python pytest, frontend build, `/health`, `/ready`, and `SMOKE_REAL.ps1` on valid real image; log result with git SHA and model hash. Protect secrets, avoid public exposure until auth/rate limits/TLS/privacy are reviewed. Never commit `.env`, `.venv`, `node_modules`.
 
-## Documentation
+## Documentation and evidence
 
-- Keep README and component documentation synchronized.
-- Document dataset and checkpoint provenance.
-- Document reproducibility and recovery.
-- Maintain Indonesian and English documentation.
+Keep docs/id and docs/en coverage equivalent. Update README + component READMEs when applicable. Images must link to real assets via relative paths; screenshots cannot imply field deployment. All metric values cite experiment files.
 
-## Definition of done
+## Definition of Done
 
-- Source changes reviewed.
-- Appropriate tests performed.
-- No fabricated experimental evidence.
-- Documentation updated.
-- Git diff inspected before commit.
+1. Scoped diff reviewed. 2. Tests with recorded outcomes. 3. Artifact hashes and provenance checked. 4. Claim matrix updated. 5. Links checked. 6. Unverified areas stated explicitly. 7. Professional commit, never force push casually.
+
+## Prohibited
+
+Invented test numbers, dummy inference presented as real, moving files to satisfy a template, training over existing champion without reason, leaking user data, deleting recovery artifacts, claiming certified safety or ONNX parity without tests.

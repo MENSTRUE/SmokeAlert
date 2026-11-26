@@ -1,0 +1,52 @@
+# SmokeAlert documentation patch manifest
+
+- Based on GitHub `MENSTRUE/SmokeAlert` branch `main`, Git tree SHA `74cf7b9dcf686ae9539ac5e53a4150d4fbec8b78` as queried 26 Nov 2026. This is **tree SHA**, not a commit SHA.
+- Standard: `MENSTRUE/documentation/prompts/MASTER_PROMPT_DOKUMENTASI.md` plus user's bilingual expanded standard.
+- Documentation-only replacement; no source code, dataset, weights or report data changed.
+- Install with backups, then review diff before Git commit.
+- Relative internal link scan missing paths: 0.
+- External URLs are references requiring an online verification if accessibility changes.
+- Outstanding: original training notebook, upstream license proof, model hash recheck, independent backup, real-image results and clean-room restore.
+
+## Generated file list
+
+- `AGENTS.md`
+- `README.md`
+- `assets/README.md`
+- `backend/AGENTS.md`
+- `backend/README.md`
+- `docs/README.md`
+- `docs/en/README.md`
+- `docs/en/architecture.md`
+- `docs/en/dataset_card.md`
+- `docs/en/dataset_provenance.md`
+- `docs/en/deployment.md`
+- `docs/en/disaster_recovery.md`
+- `docs/en/evaluation.md`
+- `docs/en/experiments.md`
+- `docs/en/limitations.md`
+- `docs/en/methodology.md`
+- `docs/en/model_card.md`
+- `docs/en/quality_gate.md`
+- `docs/en/reproducibility.md`
+- `docs/en/troubleshooting.md`
+- `docs/id/README.md`
+- `docs/id/architecture.md`
+- `docs/id/dataset_card.md`
+- `docs/id/dataset_provenance.md`
+- `docs/id/deployment.md`
+- `docs/id/disaster_recovery.md`
+- `docs/id/evaluation.md`
+- `docs/id/experiments.md`
+- `docs/id/limitations.md`
+- `docs/id/methodology.md`
+- `docs/id/model_card.md`
+- `docs/id/quality_gate.md`
+- `docs/id/reproducibility.md`
+- `docs/id/troubleshooting.md`
+- `frontend/AGENTS.md`
+- `frontend/README.md`
+- `models/README.md`
+- `notebooks/README.md`
+- `reports/README.md`
+- `scripts/README.md`
