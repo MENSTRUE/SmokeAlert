@@ -1,17 +1,5 @@
-# frontend
+# SmokeAlert React frontend
 
-Frontend architecture, components, integration, and build instructions.
+React 19 + TypeScript + Vite. Uses the real FastAPI backend. Local-only image upload, scaled bounding-box overlay, ranked results, model readiness, metrics read from API and safety disclaimers. No fabricated output, no live camera, no alerts.
 
-## Current status
-
-Inspect the actual files in this directory before documenting
-implementation details. Do not infer working functionality
-from directory existence alone.
-
-## Documentation requirements
-
-Record relevant inputs, outputs, dependencies, test evidence,
-known limitations, and reproducibility instructions.
-
-Update this document whenever the corresponding implementation
-or experiment artifacts change.
+From root: `powershell -ExecutionPolicy Bypass -File scripts/START_FRONTEND.ps1` and browse `http://127.0.0.1:5173`. For deployment set `VITE_API_BASE_URL`; allow origin in backend `CORS_ORIGINS`. Run `npm.cmd run build` in this directory for a compile check. Requires Node.js and npm. Clear preview to avoid retaining a photo after use. No server-side image storage is deliberately implemented.

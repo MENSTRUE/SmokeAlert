@@ -1,0 +1,30 @@
+{
+  "source": "D:\\porto\\100 day\\Environment_Datasets\\Day43_SmokeAlert\\DFire_Kaggle\\data\\test",
+  "split": "test",
+  "classes": {
+    "0": "smoke",
+    "1": "fire"
+  },
+  "selection_seed": 43,
+  "target_per_category": 3,
+  "selected_count": 12,
+  "category_candidates": {
+    "01_smoke_only": 1182,
+    "02_fire_only": 220,
+    "03_smoke_and_fire": 887,
+    "04_negative": 2005
+  },
+  "scan_statistics": {
+    "images_seen": 4306,
+    "missing_or_invalid_label": 12,
+    "invalid_image": 0
+  },
+  "notes": [
+    "Original image bytes preserved.",
+    "Labels copied from existing YOLO annotations.",
+    "Missing labels are not classified as negatives.",
+    "Visual diversity is approximate, not site independence.",
+    "Manual UI samples are not new independent test data.",
+    "No training or evaluation metric was generated."
+  ]
+}
